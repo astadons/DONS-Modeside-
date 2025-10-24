@@ -1,0 +1,264 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** Reset slut *********************/
+
+/*****************font opsætning********************/
+
+h1 {
+  font-size: 3rem;
+  margin-block: 1.5rem 1.2rem;
+  color: rgb(154, 3, 3);
+  font-family: "BBH Sans Hegarty", sans-serif;
+}
+h2 {
+  font-size: 1.5rem;
+  margin-block: 1.5rem 1.2rem;
+  color: rgb(246, 251, 252);
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-block: 0.5rem;
+  color: #faf8fa;
+}
+p {
+  font-size: 1rem;
+  margin-block: 1rem 2rem;
+  color: white;
+}
+
+/********************aner ik?********************/
+
+main {
+  padding: 10px;
+}
+
+body {
+  background-color: rgb(235, 110, 160);
+}
+
+/******************asses****************/
+.Accessoriestekst {
+  border: 5px solid rgb(184, 7, 7);
+  border-radius: 10px;
+  margin: 2rem;
+  padding: 1rem;
+  grid-column: span 2;
+}
+
+/**********************menu****************************************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 80px;
+  height: 80px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #1c5808;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #000000;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #fc11ba;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+
+footer {
+  color: rgb(255, 255, 255);
+}
+/**********************menu****************************************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(225, 73, 133);
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #030303;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #00fd7a;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+
+footer {
+  color: #ffffff;
+  background-color: rgb(225, 73, 133);
+  border: 5px #000000;
+}
+
+/**********about galleri**********/
+.image-container {
+  position: relative; /* gør det muligt at placere ting ovenpå hinanden */
+  width: 300px; /***større container**/
+  height: 500px;
+  overflow: hidden;
+  margin: 10px auto;
+}
+
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9; /* så man stadig kan se lidt af det bageste */
+  border-radius: 10px;
+}
+
+.overlay {
+  position: absolute;
+  width: 200px; /* større forgrundsbillede */
+  top: 80px; /* placering fra toppen */
+  left: 200px; /* placering fra venstre */
+  bottom: 70px; /* placering fra bunden */
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
